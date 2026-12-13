@@ -7,7 +7,7 @@ name = "FileBrowser Quantum"
 description.en = "Web File Browser"
 description.fr = "Navigateur de fichiers Web"
 
-version = "2.0.2~ynh1"
+version = "2.2.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -51,12 +51,12 @@ ram.runtime = "100M"
     in_subdir = false
     rename = "filebrowser"
     extract = false
-    amd64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.0.2-stable/linux-amd64-filebrowser"
-    amd64.sha256 = "5710dc6f51d77f1db884eace44f6952286c49f2ce40b6a59af37e0dc7c4a8bbd"
-    arm64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.0.2-stable/linux-arm64-filebrowser"
-    arm64.sha256 = "03eac074efc1b0ef3cb39882c04eeee26027049d261b6b6706650d4ac2d8e21c"
-    armhf.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.0.2-stable/linux-armv7-filebrowser"
-    armhf.sha256 = "1033a02e03e2203ca0ab3c430bda7f2d931250ba4cb7ee28cb3801f827496af2"
+    amd64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-amd64-filebrowser"
+    amd64.sha256 = "236de40ab1b1c71ec4a9bf8c0becedc5127277784dfb01059fa4eb2f2e52a879"
+    arm64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-arm64-filebrowser"
+    arm64.sha256 = "fd3f464cb0b26908ecdc3fa5f15546ed47e880ad60b5b77407df4a1be2b92fdc"
+    armhf.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-armv7-filebrowser"
+    armhf.sha256 = "sha256:e08d455543427ef15f62a45d2c77627993c3fced10afbc5955a6f7fb1f877a7d"
     autoupdate.strategy = "latest_github_release"
     autoupdate.version_regex = "v(\\d+\\.\\d+\\.\\d+)-stable"
     autoupdate.asset.amd64 = "linux-amd64-filebrowser"
