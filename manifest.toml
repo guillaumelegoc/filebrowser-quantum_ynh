@@ -48,9 +48,9 @@ ram.runtime = "100M"
     [resources.sources]
 
     [resources.sources.main]
-    in_subdir = false
+    in_subdir = true
     rename = "filebrowser"
-    extract = false
+    extract = true
     amd64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-filebrowser-amd64.tar.gz"
     amd64.sha256 = "236de40ab1b1c71ec4a9bf8c0becedc5127277784dfb01059fa4eb2f2e52a879"
     arm64.url = "https://github.com/gtsteffaniak/filebrowser/releases/download/v2.2.1-beta/linux-filebrowser-arm64.tar.gz"
@@ -59,9 +59,9 @@ ram.runtime = "100M"
     armhf.sha256 = "sha256:e08d455543427ef15f62a45d2c77627993c3fced10afbc5955a6f7fb1f877a7d"
     autoupdate.strategy = "latest_github_release"
     autoupdate.version_regex = "v(\\d+\\.\\d+\\.\\d+)-stable"
-    autoupdate.asset.amd64 = "linux-amd64-filebrowser"
-    autoupdate.asset.arm64 = "linux-arm64-filebrowser"
-    autoupdate.asset.armhf = "linux-armv7-filebrowser"
+    autoupdate.asset.amd64 = "linux-filebrowser-amd64"
+    autoupdate.asset.arm64 = "linux-filebrowser-arm64"
+    autoupdate.asset.armhf = "linux-filebrowser-armhf"
 
     [resources.system_user]
 
